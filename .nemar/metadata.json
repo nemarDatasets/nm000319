@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kueper2024: Unilateral vs bilateral movement-execution EEG dataset",
-  "description": "This dataset contains EEG recordings from 8 healthy participants performing self-initiated, self-paced reaching movements in two conditions: unilateral (right arm) and bilateral (both arms). Data were recorded with a 64-channel wireless active-electrode system at 500 Hz. The dataset supports research on movement intention recognition for exoskeleton-supported stroke rehabilitation.",
-  "methods_description": "EEG was recorded with a Brain Products LiveAmp64 and Acticap slim active electrodes (extended 10-20 montage, FCz reference, AFz ground, 500 Hz sampling, amplifier prefiltered at 0.1-131 Hz). Each participant performed 3 sets of 40 self-initiated movements per condition (unilateral and bilateral), giving 6 runs per subject.",
+  "description": "EEG recordings of self-initiated, self-paced reaching movements performed unilaterally (right arm, button press) or bilaterally (both arms synchronously) by healthy participants. The dataset supports movement intention recognition for exoskeleton-supported stroke rehabilitation and BCI research. It was recorded with a 64-channel wireless active-electrode system and re-released in BIDS format with HED annotations. Version 1.1.0 extends the cohort to 14 participants and corrects the event and paradigm descriptions.",
+  "methods_description": "EEG was recorded at 500 Hz with a Brain Products LiveAmp64 and Acticap slim active electrodes (64 EEG channels plus 3 misc channels, extended 10-20 montage, reference FCz, ground AFz). Each trial began with a rest of at least 5 s with the hands on hand switches, followed by a self-paced unilateral or bilateral reaching movement. The amplifier applied a 0.1-131 Hz hardware prefilter, and no further preprocessing was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,6 +41,21 @@
           "scheme": "ROR"
         }
       ]
+    },
+    "Kartik Chari": {
+      "orcid": "0009-0004-6449-2152",
+      "affiliations": [
+        {
+          "name": "German Research Center for Artificial Intelligence",
+          "identifier": "edmo:3380",
+          "scheme": "OTHER"
+        },
+        {
+          "name": "University of Duisburg-Essen",
+          "identifier": "https://ror.org/04mz5ra38",
+          "scheme": "ROR"
+        }
+      ]
     }
   },
   "keywords": [
@@ -48,31 +63,29 @@
       "term": "EEG"
     },
     {
+      "term": "movement execution"
+    },
+    {
       "term": "movement intention"
     },
     {
-      "term": "event-related potentials"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "event-related potentials"
     },
     {
       "term": "stroke rehabilitation"
     },
     {
       "term": "lateralized readiness potential"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41598-024-65910-8",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.5281/zenodo.10229480",
@@ -98,6 +111,11 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.5281/zenodo.17940098",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -106,18 +124,19 @@
     "eeg"
   ],
   "sizes": [
-    "4.61 GB (198 files)"
+    "7.87 GB (301 files)"
   ],
   "formats": [
     ".edf",
     ".eeg",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "ee0b0c7e6ded73c0d22a8174d632d13a339a267a51aec65f1524cd7b15105db8"
+  "source_hash": "ee24a35349961bb9e0a5070a14848d44c9706966e84a7e8e30b885bde2c6b231"
 }
