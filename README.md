@@ -169,3 +169,7 @@ Corrections to statements above
   - File names: the 49 recordings of sub-1 to sub-8 and their sidecars are renamed from task-imagery to task-reaching.
     The 1.0.x scans tables (task-imagery file names and acquisition times) are kept unchanged under
     sourcedata/task-imagery-scans-1.0.2/sub-<N>/ses-0/.
+
+## Version 1.2.0 (2026-12-20)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`11005f45`): Rebuilt all 67 unilateral and bilateral runs across all 14 subjects from source BrainVision files without EDF cropping or quantization (task label standardized from reaching to imagery). Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.1.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.1.0/`.
