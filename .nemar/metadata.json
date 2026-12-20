@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kueper2024: Unilateral vs bilateral movement-execution EEG dataset",
-  "description": "EEG recordings of self-initiated, self-paced reaching movements performed unilaterally (right arm, button press) or bilaterally (both arms synchronously) by healthy participants. The dataset supports movement intention recognition for exoskeleton-supported stroke rehabilitation and BCI research. It was recorded with a 64-channel wireless active-electrode system and re-released in BIDS format with HED annotations. Version 1.1.0 extends the cohort to 14 participants and corrects the event and paradigm descriptions.",
-  "methods_description": "EEG was recorded at 500 Hz with a Brain Products LiveAmp64 and Acticap slim active electrodes (64 EEG channels plus 3 misc channels, extended 10-20 montage, reference FCz, ground AFz). Each trial began with a rest of at least 5 s with the hands on hand switches, followed by a self-paced unilateral or bilateral reaching movement. The amplifier applied a 0.1-131 Hz hardware prefilter, and no further preprocessing was applied.",
+  "description": "EEG recordings of self-initiated, self-paced reaching movements performed unilaterally (right arm, button press) or bilaterally (both arms synchronously) by healthy participants. The dataset supports movement intention recognition for exoskeleton-supported stroke rehabilitation and brain-computer interface research. It is re-released in BIDS format via MOABB and includes data from two studies, recorded with a 64-channel active-electrode wireless EEG system.",
+  "methods_description": "EEG was recorded at 500 Hz with a Brain Products LiveAmp64 wireless amplifier and Acticap slim active electrodes (64 EEG channels plus 3 misc, extended 10-20 montage, reference FCz, ground AFz). Participants rested for at least 5 s with their hands on switches, then performed self-paced unilateral (right thumb button press) or bilateral reaching movements, in 3 sets of 40 movements per condition. The amplifier applied a 0.1-131 Hz hardware prefilter.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -63,16 +63,16 @@
       "term": "EEG"
     },
     {
-      "term": "movement execution"
-    },
-    {
       "term": "movement intention"
     },
     {
-      "term": "brain-computer interface"
+      "term": "movement execution"
     },
     {
       "term": "event-related potentials"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "stroke rehabilitation"
@@ -124,10 +124,9 @@
     "eeg"
   ],
   "sizes": [
-    "7.87 GB (301 files)"
+    "12.00 GB (435 files)"
   ],
   "formats": [
-    ".edf",
     ".eeg",
     ".json",
     ".md",
@@ -138,5 +137,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "ee24a35349961bb9e0a5070a14848d44c9706966e84a7e8e30b885bde2c6b231"
+  "source_hash": "8cc4605dc3a008e9c0ee744bf657776fbb482eeb894be3491b6e282d26604883"
 }
