@@ -1,0 +1,37 @@
+{
+    "TaskName": "imagery",
+    "Manufacturer": "Brain Products",
+    "PowerLineFrequency": 50.0,
+    "SamplingFrequency": 500.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 643.078,
+    "RecordingType": "continuous",
+    "EEGReference": "FCz",
+    "EEGGround": "AFz",
+    "EEGPlacementScheme": "extended 10-20",
+    "EEGChannelCount": 64,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "ManufacturersModelName": "Brain Products LiveAmp64 (wireless, active electrodes)",
+    "SoftwareVersions": "Presentation (Neurobehavioral Systems, Inc.)",
+    "CapManufacturer": "Brain Products GmbH",
+    "CapManufacturersModelName": "Acticap slim",
+    "HardwareFilters": {
+        "Bandpass": {
+            "LowCutoffFrequency": 0.1,
+            "HighCutoffFrequency": 131.0
+        }
+    },
+    "TaskDescription": "Executed (not imagined), self-initiated, self-paced reaching movements: unilateral (right thumb presses a button in front of the participant) and bilateral (both arms synchronously), each followed by a return of the hands to hand switches. Each movement follows a rest of at least 5 s with the hands on the switches; a shorter rest triggered an error message. 3 sets of 40 movements per condition. First study: 8 subjects, both conditions; second study: 6 subjects, unilateral only. Trial duration: 3.0s.",
+    "Instructions": "n/a",
+    "CogAtlasID": "https://www.cognitiveatlas.org/task/id/trm_4c8a834779883/",
+    "InstitutionName": "German Research Centre for Artificial Intelligence (DFKI)",
+    "InstitutionAddress": "DE",
+    "InstitutionalDepartmentName": "Robotics Innovation Center (DFKI); Institute of Medical Technology Systems (University of Duisburg-Essen)",
+    "SubjectArtefactDescription": "Impedance kept below 5.0 kOhm",
+    "DeviceSerialNumber": "n/a",
+    "Description": "EEG dataset of self-initiated, executed unilateral (right arm) and bilateral reaching movements from 14 healthy subjects (8 in both conditions, 6 in the unilateral condition only), for movement intention recognition in exoskeleton-supported rehabilitation."
+}

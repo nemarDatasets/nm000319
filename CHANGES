@@ -1,3 +1,8 @@
+1.2.0 2026-12-20
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit 11005f45): Rebuilt all 67 unilateral and bilateral runs across all 14 subjects from source BrainVision files without EDF cropping or quantization (task label standardized from reaching to imagery).
+  - Archived prior v1.1.0 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.1.0/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 1.1.0 2026-10-29
   - Added: participants sub-9 to sub-14 (second study of the release, unilateral condition only; Zenodo
     10.5281/zenodo.17940098) with their recordings and 54 BrainVision source files; sub-1 to sub-8 come from the
